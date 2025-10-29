@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Recursos y Soluciones — Usuario Seguro</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: "Poppins", sans-serif;
+    background: url('fe198638-819d-4da6-9a9b-58429842f674.png') center/contain repeat fixed,
+                linear-gradient(180deg, #071127 0%, #0f1724 100%);
+    color: #e6eef8;
+    margin: 0;
+    padding: 40px;
+  }
+  .contenedor {
+    max-width: 950px;
+    margin: auto;
+    background: rgba(255,255,255,0.03);
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+  }
+  h1 {
+    color: #7c3aed;
+    text-align: center;
+    font-weight: 700;
+  }
+  p {
+    line-height: 1.7;
+    color: #cbd5e1;
+    text-align: justify;
+  }
+  ul {
+    color: #cbd5e1;
+    line-height: 1.7;
+    margin-left: 20px;
+  }
+  a {
+    color: #3b82f6;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+
+  /* --- Bloques con imagen --- */
+  .bloque {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: rgba(255,255,255,0.04);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 30px 0;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+  }
+  .bloque img {
+    width: 260px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+  }
+  .bloque-texto h3 {
+    color: #93c5fd;
+    margin-bottom: 10px;
+  }
+  .bloque-texto p {
+    margin: 0;
+    font-size: 15px;
+  }
+
+  @media (max-width: 768px) {
+    .bloque {
+      flex-direction: column;
+      text-align: center;
+    }
+    .bloque img {
+      width: 100%;
+      max-width: 400px;
+    }
+  }
+
+  /* === Evaluador de contraseñas === */
+  .evaluador {
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 0 10px rgba(124,58,237,0.2);
+  }
+  .evaluador h4 {
+    color: #93c5fd;
+    margin-bottom: 10px;
+  }
+  .evaluador p {
+    font-size: 14px;
+    color: #a5b4fc;
+    margin-bottom: 10px;
+  }
+  .evaluador input {
+    width: 100%;
+    background: rgba(0,0,0,0.4);
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 10px;
+    color: #e2e8f0;
+    font-size: 15px;
+    outline: none;
+    margin-bottom: 10px;
+  }
+  .evaluador input:focus {
+    border-color: #7c3aed;
+  }
+  .resultado {
+    border: 1px dashed #475569;
+    border-radius: 8px;
+    padding: 8px;
+    text-align: center;
+    font-size: 14px;
+    color: #f1f5f9;
+  }
+</style>
+</head>
+<body>
+<div class="contenedor">
+  <h1>Recursos y Soluciones</h1>
+  <p>Si crees que has sido víctima de un ciberataque o deseas fortalecer tu seguridad digital, existen múltiples herramientas y servicios que pueden ayudarte. A continuación encontrarás recursos confiables y gratuitos para mejorar tu protección y actuar frente a incidentes de seguridad.</p>
+
+  <!-- 1️⃣ Antivirus Gratuitos -->
+<div class="bloque">
+    <img src="imagenes/lista-2.png" alt="Antivirus gratuitos y confiables">
+    <div class="bloque-texto">
+      <h3>1. Antivirus Gratuitos y de Confianza</h3>
+      <p>Un buen antivirus es esencial para detectar y eliminar programas maliciosos antes de que dañen tu dispositivo. Opciones como <strong>Avast Free</strong>, <strong>AVG</strong> y <strong>Bitdefender Free</strong> ofrecen protección sólida sin costo. Mantén tu antivirus actualizado y realiza análisis completos de manera regular.</p>
+      <ul>
+    <li><strong><a href="https://www.avast.com/" target="_blank">Avast Free Antivirus</a>:</strong> ofrece escaneo en tiempo real, protección web y de correo electrónico.</li>
+    <li><strong><a href="https://www.avg.com/" target="_blank">AVG Antivirus Free</a>:</strong> protege contra virus, spyware y ransomware con un rendimiento ligero.</li>
+    <li><strong><a href="https://www.bitdefender.com/" target="_blank">Bitdefender Free</a>:</strong> destaca por su precisión en la detección de malware y facilidad de uso.</li>
+  </ul>
+  <p><em>Consejo:</em> mantén tu antivirus siempre actualizado y realiza análisis completos de manera periódica.</p>
+
+    </div>
+  </div>
+
+  <!-- 2️⃣ Gestores de Contraseñas -->
+  <div class="bloque">
+    <img src="imagenes/contraseña-ithan - copia2.png" alt="Gestores de contraseñas">
+    <div class="bloque-texto">
+      <h2>2. Gestores de Contraseñas</h2>
+  <p>Usar contraseñas únicas y seguras es una de las medidas más efectivas para evitar ataques. Los gestores de contraseñas almacenan tus claves de forma cifrada y te ayudan a generar contraseñas seguras automáticamente.</p>
+  <ul>
+    <li><strong><a href="https://1password.com/" target="_blank">1Password</a>:</strong> ofrece sincronización segura entre dispositivos y autenticación en dos pasos.</li>
+    <li><strong><a href="https://bitwarden.com/" target="_blank">Bitwarden</a>:</strong> opción gratuita y de código abierto, ideal para usuarios que priorizan la transparencia.</li>
+    <li><strong><a href="https://www.lastpass.com/" target="_blank">LastPass</a>:</strong> permite almacenar contraseñas y autocompletar formularios de forma segura.</li>
+  </ul>
+  <p><em>Consejo:</em> combina el uso de un gestor con la verificación en dos pasos (2FA) para maximizar tu seguridad.</p>
+
+      <!-- 🔐 Evaluador de contraseñas -->
+      <div class="evaluador">
+        <h4>Evaluador de contraseñas (local)</h4>
+        <p>No guardamos nada. Te orienta sobre <em>longitud</em>, <em>variedad</em> y <em>no reutilización</em>.</p>
+        <input type="password" id="passwordInput" placeholder="Introduce una contraseña (solo para probar)">
+        <div class="resultado" id="resultado">Introduce una contraseña para evaluar su seguridad.</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 3️⃣ Verificación de correos -->
+  <div class="bloque">
+    <img src="imagenes/engaño-2.png" alt="Verificación de correos sospechosos">
+    <div class="bloque-texto">
+  <h2>3. Verificación de Correos Sospechosos</h2>
+  <p>Antes de abrir un archivo adjunto o hacer clic en un enlace, verifica si el contenido es malicioso. Existen servicios en línea que analizan enlaces, archivos y direcciones sospechosas.</p>
+  <ul>
+    <li><strong><a href="https://www.virustotal.com/" target="_blank">VirusTotal</a>:</strong> escanea URLs y archivos usando múltiples motores antivirus.</li>
+    <li><strong><a href="https://www.phishtank.com/" target="_blank">PhishTank</a>:</strong> base de datos comunitaria de sitios web usados para phishing.</li>
+    <li><strong><a href="https://emailrep.io/" target="_blank">EmailRep.io</a>:</strong> analiza direcciones de correo electrónico y evalúa su reputación.</li>
+  </ul>
+  <p><em>Consejo:</em> nunca abras mensajes con urgencia exagerada o promesas de premios. Verifica primero el remitente.</p>
+    </div>
+  </div>
+
+  <!-- 4️⃣ Reporte de fraudes -->
+  <div class="bloque">
+    <img src="imagenes/estafas-2.png" alt="Reporte de fraudes en línea">
+    <div class="bloque-texto">
+  <h2>4. Reporte de Fraudes y Delitos Cibernéticos</h2>
+  <p>Si fuiste víctima de un fraude en línea, suplantación de identidad o robo de datos, es fundamental reportarlo a las autoridades competentes. Muchos países cuentan con canales oficiales de denuncia.</p>
+  <ul>
+    <li><strong>Bolivia:</strong> Plataforma de Denuncia de Delitos Informáticos – Policía Boliviana.</li>
+    <li><strong>México:</strong> <a href="https://www.gob.mx/sspc" target="_blank">SSPC — Ciberseguridad México</a>.</li>
+    <li><strong>España:</strong> <a href="https://www.incibe.es/" target="_blank">INCIBE — Instituto Nacional de Ciberseguridad</a>.</li>
+    <li><strong>EE.UU.:</strong> <a href="https://www.ic3.gov/" target="_blank">IC3 — Internet Crime Complaint Center (FBI)</a>.</li>
+  </ul>
+  <p><em>Consejo:</em> guarda evidencia como correos, capturas o mensajes antes de presentar una denuncia.</p>
+
+    </div>
+  </div>
+
+  <!-- 5️⃣ Copias de seguridad -->
+  <div class="bloque">
+    <img src="imagenes/copias.png" alt="Copias de seguridad de datos">
+    <div class="bloque-texto">
+<h2>5. Copias de Seguridad y Recuperación de Datos</h2>
+  <p>Realizar respaldos periódicos garantiza que tu información esté protegida incluso si sufres un ataque de ransomware o pérdida de datos.</p>
+  <ul>
+    <li><strong>Google Drive / OneDrive:</strong> soluciones en la nube para almacenamiento automático de archivos.</li>
+    <li><strong>Acronis True Image:</strong> herramienta avanzada para clonar discos y crear copias completas del sistema.</li>
+    <li><strong>Backblaze:</strong> servicio de respaldo continuo con recuperación rápida en caso de emergencia.</li>
+  </ul>
+  <p><em>Consejo:</em> mantén una copia local y otra en la nube. La regla “3-2-1” (tres copias, dos medios, una fuera de línea) es una buena práctica.</p>
+
+    </div>
+  </div>
+
+  <!-- 6️⃣ Educación y capacitación -->
+  <div class="bloque">
+    <img src="imagenes/enseña.png" alt="Educación en ciberseguridad">
+    <div class="bloque-texto">
+<h2>6. Educación y Capacitación en Ciberseguridad</h2>
+  <p>La prevención más efectiva es la educación. Mantente informado sobre nuevas amenazas y comparte tus conocimientos con otros.</p>
+  <ul>
+    <li><strong><a href="https://cybermap.kaspersky.com/" target="_blank">Kaspersky Cybermap:</a></strong> visualiza ataques cibernéticos en tiempo real.</li>
+    <li><strong><a href="https://www.incibe.es/ciudadania/formacion" target="_blank">INCIBE Formación:</a></strong> cursos gratuitos sobre seguridad digital.</li>
+    <li><strong><a href="https://learndigital.withgoogle.com/activate" target="_blank">Google Actívate:</a></strong> ofrece formación sobre ciberseguridad y competencias digitales.</li>
+  </ul>
+  <p><em>Consejo:</em> la mejor defensa es el conocimiento: mantente actualizado y enseña a otros cómo protegerse.</p>
+
+    </div>
+  </div>
+
+  <p style="margin-top:35px; text-align:center;">
+    <a href="index.html">⬅ Volver al inicio</a>
+  </p>
+</div>
+
+<!-- === SCRIPT del evaluador === -->
+<script>
+  const input = document.getElementById('passwordInput');
+  const resultado = document.getElementById('resultado');
+
+  input.addEventListener('input', () => {
+    const pwd = input.value;
+    if (!pwd) {
+      resultado.textContent = "Introduce una contraseña para evaluar su seguridad.";
+      resultado.style.color = "#e2e8f0";
+      return;
+    }
+
+    let puntuacion = 0;
+    if (pwd.length >= 8) puntuacion++;
+    if (/[A-Z]/.test(pwd)) puntuacion++;
+    if (/[a-z]/.test(pwd)) puntuacion++;
+    if (/[0-9]/.test(pwd)) puntuacion++;
+    if (/[^A-Za-z0-9]/.test(pwd)) puntuacion++;
+
+    const mensajes = [
+      "Muy débil ❌ — demasiado corta o simple.",
+      "Débil ⚠️ — necesita más variedad.",
+      "Moderada ⚙️ — mejora con símbolos o mayúsculas.",
+      "Buena ✅ — contraseña sólida.",
+      "Excelente 🔒 — contraseña fuerte y segura."
+    ];
+
+    resultado.textContent = mensajes[puntuacion - 1] || mensajes[0];
+    resultado.style.color = ["#f87171", "#fbbf24", "#facc15", "#34d399", "#4ade80"][puntuacion - 1] || "#e2e8f0";
+  });
+</script>
+</body>
+</html>
